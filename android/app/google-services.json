@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "559487459623",
+    "project_id": "employeedetails-28922",
+    "storage_bucket": "employeedetails-28922.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:559487459623:android:9e593cedfb348b21aa4902",
+        "android_client_info": {
+          "package_name": "com.kopu.employeedetails1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAqFoP3YffS43PiESnljUY2u7ppicOma5g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:559487459623:android:1f29eff8c054a823aa4902",
+        "android_client_info": {
+          "package_name": "com.kopu.gameapp_skiezui"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAqFoP3YffS43PiESnljUY2u7ppicOma5g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
